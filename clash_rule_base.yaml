@@ -1,7 +1,7 @@
 mixed-port: 11778
 ipv6: false
 allow-lan: true
-unified-delay: false
+unified-delay: true
 tcp-concurrent: true
 log-level: warning
 find-process-mode: always
